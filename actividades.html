@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Qué hacemos? - Criollos al Rescate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">
+        <img src="logo.jpeg" alt="Logo Criollos al Rescate">
+        <h2>Criollos al Rescate</h2>
+    </a>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="info.html">Info</a>
+        <a href="adopta.html">Adopta</a>
+        <a href="cuidados.html">Cuidados</a>
+        <a href="donaciones.html">Donaciones</a>
+        <a href="faq.html">FAQ</a>
+        <a href="actividades.html" class="activo">¿Qué hacemos?</a>
+    </nav>
+</header>
+
+<main class="contenedor">
+
+    <div class="seccion-titulo revelar">
+        <h2>¿Qué hacemos en Criollos al Rescate?</h2>
+        <p>Recorre el carrusel interactivo para descubrir cada parte de nuestra labor o abre el detalle de cada servicio.</p>
+    </div>
+
+    <section id="carrusel-actividades" class="carrusel-caja revelar">
+        <div class="carrusel-encabezado">
+            <span id="slide-etiqueta" class="badge badge-rosa">Adopción responsable</span>
+            <small id="slide-contador" style="font-weight: 800; color: #217994;">Tarjeta 1 de 4</small>
+        </div>
+
+        <div class="carrusel-slide">
+            <div class="slide-layout">
+                <img id="slide-imagen" src="slide-adopcion.jpg" alt="Actividad de Criollos al Rescate" class="slide-img">
+                <div>
+                    <h3 id="slide-titulo" style="margin: 0 0 8px; color: #217994; font-size: 1.55rem;">Hogares que cambian historias</h3>
+                    <p id="slide-texto" style="margin: 0 0 16px; font-size: 1.03rem;"></p>
+                    <a id="slide-enlace" href="adopta.html" class="btn btn-primario">Ir a Adopta</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="carrusel-controles">
+            <div style="display: flex; gap: 10px;">
+                <button id="btn-prev-slide" class="btn btn-turquesa">Anterior</button>
+                <button id="btn-next-slide" class="btn btn-primario">Siguiente</button>
+            </div>
+            <div id="puntos-carrusel" class="puntos-carrusel"></div>
+        </div>
+    </section>
+
+    <div class="tarjetas revelar">
+        <div class="tarjeta">
+            <span class="badge">Orientación</span>
+            <h3>Centro de acopio y guía</h3>
+            <p>Ofrecemos orientación ciudadana y funcionamos como centro de acopio.</p>
+            <button class="btn btn-turquesa btn-detalle-actividad"
+                data-titulo="Orientación y centro de acopio"
+                data-detalle="Guiamos a personas sobre tenencia responsable y canalizamos donativos en especie previamente solicitados en nuestras redes sociales.">Ver detalle</button>
+        </div>
+
+        <div class="tarjeta">
+            <span class="badge badge-rosa">Prevención</span>
+            <h3>Vacunas y desparasitaciones</h3>
+            <p>Impulsamos jornadas de vacunación y desparasitación para su bienestar integral.</p>
+            <button class="btn btn-turquesa btn-detalle-actividad"
+                data-titulo="Vacunas y desparasitaciones"
+                data-detalle="La prevención protege a perros y gatos contra enfermedades virales y parásitos. Consulta en nuestras redes oficiales las fechas disponibles.">Ver detalle</button>
+        </div>
+    </div>
+
+    <div class="aviso revelar">
+        <h3>¡Aviso importante!</h3>
+        <p><strong>NO SOMOS REFUGIO. NO ACEPTAMOS MÁS.</strong></p>
+    </div>
+
+</main>
+
+<div id="modal-actividad" class="modal-fondo">
+    <div class="modal-tarjeta">
+        <button id="cerrar-modal" class="cerrar-modal" aria-label="Cerrar">&times;</button>
+        <span class="badge badge-rosa">Detalle de actividad</span>
+        <h3 id="modal-titulo"></h3>
+        <p id="modal-texto" class="texto"></p>
+        <p style="font-size: 0.9rem; color: #58687d;">Si deseas más información, consulta directamente en nuestras redes sociales.</p>
+    </div>
+</div>
+
+<footer>
+    <div class="footer-contenido">
+        <h3>Criollos al Rescate</h3>
+        <p>Adopción responsable y bienestar animal. Contáctanos en nuestras redes oficiales:</p>
+        <div class="footer-redes">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="red-link">
+                <svg viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+                Facebook: Criollos al rescate
+            </a>
+            <a href="https://www.instagram.com/criollos_al_rescate/" target="_blank" rel="noopener" class="red-link">
+                <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+                Instagram: @criollos_al_rescate
+            </a>
+        </div>
+        <p class="footer-nota">Si deseas más información, consulta directamente nuestras redes oficiales.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

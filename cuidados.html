@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuidados - Criollos al Rescate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">
+        <img src="logo.jpeg" alt="Logo Criollos al Rescate">
+        <h2>Criollos al Rescate</h2>
+    </a>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="info.html">Info</a>
+        <a href="adopta.html">Adopta</a>
+        <a href="cuidados.html" class="activo">Cuidados</a>
+        <a href="donaciones.html">Donaciones</a>
+        <a href="faq.html">FAQ</a>
+        <a href="actividades.html">¿Qué hacemos?</a>
+    </nav>
+</header>
+
+<main class="contenedor">
+
+    <div class="seccion-titulo revelar">
+        <h2>Cuidados que sí marcan la diferencia</h2>
+        <p>Antes de leer todo, aviéntate estos mini retos rápidos y ve qué tanto cuidas los detalles.</p>
+        <div style="margin-top: 14px; display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;">
+            <a href="#mini-retos" class="btn btn-primario">Ir a los mini retos</a>
+            <a href="#bloques-cuidados" class="btn btn-secundario">Ver guía filtrable</a>
+        </div>
+    </div>
+
+    <section id="mini-retos" class="reto-caja revelar">
+        <div class="mini-reto-grid">
+            <img src="cuidados-reto.jpg" alt="Retos de cuidado animal" class="slide-img" onerror="this.src='logo.jpeg'">
+            <div>
+                <span class="badge badge-coral">Mini reto 1</span>
+                <h3>¿Qué conviene darle de tomar o comer a diario?</h3>
+                <div class="reto-opciones">
+                    <button class="btn-reto-opcion" data-reto="resp-reto-1" data-correcto="si"
+                        data-mensaje="Agua fresca y limpia todo el día, más alimento adecuado a su etapa.">Agua limpia y alimento acorde</button>
+                    <button class="btn-reto-opcion" data-reto="resp-reto-1" data-correcto="no"
+                        data-mensaje="Las sobras muy condimentadas o huesos cocidos pueden lastimar su estómago.">Sobras condimentadas o huesos cocidos</button>
+                </div>
+                <div id="resp-reto-1" class="respuesta-reto"></div>
+            </div>
+        </div>
+
+        <hr style="border: none; border-top: 1px dashed #d6e8ef; margin: 22px 0;">
+
+        <span class="badge">Mini reto 2</span>
+        <h3>¿Por qué importan vacunas y desparasitación?</h3>
+        <div class="reto-opciones">
+            <button class="btn-reto-opcion" data-reto="resp-reto-2" data-correcto="si"
+                data-mensaje="Previenen enfermedades y parásitos antes de que se vuelvan un riesgo grave.">Previenen enfermedades y cuidan su salud</button>
+            <button class="btn-reto-opcion" data-reto="resp-reto-2" data-correcto="no"
+                data-mensaje="La prevención constante evita emergencias costosas y protege su bienestar.">Solo se hacen cuando ya se ven enfermos</button>
+        </div>
+        <div id="resp-reto-2" class="respuesta-reto"></div>
+    </section>
+
+    <div id="bloques-cuidados" class="tabs-botones revelar" style="justify-content: center; border: none; margin-top: 32px;">
+        <button class="tab-btn filtro-cuidado activo" data-categoria="todos">Todos los cuidados</button>
+        <button class="tab-btn filtro-cuidado" data-categoria="salud">Salud preventiva</button>
+        <button class="tab-btn filtro-cuidado" data-categoria="hogar">Adaptación en casa</button>
+    </div>
+
+    <section class="tarjetas revelar">
+        <div class="tarjeta tarjeta-cuidado" data-categoria="salud">
+            <span class="badge">Salud</span>
+            <h3>Esquema de vacunación</h3>
+            <p>Mantener al día sus vacunas protege su vida y evita contagios en paseos o parques.</p>
+        </div>
+
+        <div class="tarjeta tarjeta-cuidado" data-categoria="salud">
+            <span class="badge badge-rosa">Prevención</span>
+            <h3>Desparasitación periódica</h3>
+            <p>Tanto interna como externa (pulgas y garrapatas), recomendada periódicamente según indicación veterinaria.</p>
+        </div>
+
+        <div class="tarjeta tarjeta-cuidado" data-categoria="salud">
+            <span class="badge badge-coral">Responsabilidad</span>
+            <h3>Esterilización</h3>
+            <p>Ayuda a evitar camadas no deseadas, reduce el abandono y previene enfermedades graves.</p>
+        </div>
+
+        <div class="tarjeta tarjeta-cuidado" data-categoria="hogar">
+            <span class="badge badge-rosa">Hogar</span>
+            <h3>Primeros días en casa</h3>
+            <p>Dale un espacio tranquilo, horarios fijos de comida y paciencia mientras reconoce su nuevo entorno.</p>
+        </div>
+
+        <div class="tarjeta tarjeta-cuidado" data-categoria="hogar">
+            <span class="badge">Seguridad</span>
+            <h3>Plaquita y correa</h3>
+            <p>Siempre paséalo con pechera o collar seguro y una placa con número telefónico por cualquier imprevisto.</p>
+        </div>
+
+        <div class="tarjeta tarjeta-cuidado" data-categoria="hogar">
+            <span class="badge badge-coral">Bienestar</span>
+            <h3>Alimentación e hidratación</h3>
+            <p>Agua limpia disponible todo el día y croquetas acordes a su edad y tamaño.</p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="footer-contenido">
+        <h3>Criollos al Rescate</h3>
+        <p>Adopción responsable y bienestar animal. Contáctanos en nuestras redes oficiales:</p>
+        <div class="footer-redes">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="red-link">
+                <svg viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+                Facebook: Criollos al rescate
+            </a>
+            <a href="https://www.instagram.com/criollos_al_rescate/" target="_blank" rel="noopener" class="red-link">
+                <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+                Instagram: @criollos_al_rescate
+            </a>
+        </div>
+        <p class="footer-nota">Si deseas más información, consulta directamente nuestras redes oficiales.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

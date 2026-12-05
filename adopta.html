@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adopta - Criollos al Rescate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">
+        <img src="logo.jpeg" alt="Logo Criollos al Rescate">
+        <h2>Criollos al Rescate</h2>
+    </a>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="info.html">Info</a>
+        <a href="adopta.html" class="activo">Adopta</a>
+        <a href="cuidados.html">Cuidados</a>
+        <a href="donaciones.html">Donaciones</a>
+        <a href="faq.html">FAQ</a>
+        <a href="actividades.html">¿Qué hacemos?</a>
+    </nav>
+</header>
+
+<main class="contenedor">
+
+    <div class="seccion-titulo revelar">
+        <h2>Adopta a un amigo</h2>
+        <p>Adoptar es una oportunidad para brindar cariño, estabilidad y un hogar responsable a un animal.</p>
+    </div>
+
+    <div class="tarjetas revelar">
+        <div class="tarjeta">
+            <span class="badge">Paso 1</span>
+            <h3>Conoce a tu compañero</h3>
+            <p>Pregunta sobre su edad, personalidad, nivel de energía, salud y necesidades específicas.</p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="badge badge-rosa">Paso 2</span>
+            <h3>Prepara tu hogar</h3>
+            <p>Acondiciona un espacio seguro, cómodo y libre de riesgos para recibir a tu nuevo compañero.</p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="badge badge-coral">Paso 3</span>
+            <h3>Compromiso de por vida</h3>
+            <p>Brinda alimentación adecuada, vacunas, desparasitación y amor durante toda su vida.</p>
+        </div>
+    </div>
+
+    <section id="test-adopcion" class="test-caja revelar">
+        <span class="badge badge-rosa">Dinámica interactiva</span>
+        <h2>Test: ¿Qué compañero ideal encaja con tu hogar?</h2>
+        <p class="texto">Responde estas 4 preguntas rápidas para descubrir qué perfil de perrito se adapta mejor a tu rutina.</p>
+
+        <div id="test-bloque-preguntas">
+            <small id="test-paso" style="font-weight: 800; color: #329fc0;">Pregunta 1 de 4</small>
+            <div class="barra-progreso-fondo">
+                <div id="test-progreso" class="barra-progreso-relleno"></div>
+            </div>
+
+            <h3 id="test-pregunta">Cargando pregunta...</h3>
+            <div id="test-opciones" class="opciones-grid"></div>
+        </div>
+
+        <div id="test-resultado" class="resultado-test">
+            <div class="resultado-flex">
+                <img id="res-imagen" src="logo.jpeg" alt="Compañero ideal sugerido" class="resultado-img">
+                <div class="resultado-info">
+                    <span class="badge">Resultado de tu perfil</span>
+                    <h3 id="res-titulo"></h3>
+                    <p id="res-descripcion" class="texto"></p>
+                    <p id="res-consejo" style="font-weight: 700; color: #217994;"></p>
+                    <p style="font-size: 0.92rem; color: #58687d;">
+                        *Este test es orientativo. Para conocer si hay perritos disponibles y los requisitos actuales, escríbenos por Facebook o Instagram.
+                    </p>
+                    <button id="btn-reiniciar-test" class="btn btn-turquesa">Volver a hacer el test</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="aviso revelar">
+        <h3>Consulta disponibilidad oficial</h3>
+        <p>
+            Consulta las redes sociales oficiales de <b>Criollos al Rescate</b> (Facebook e Instagram en el pie de página)
+            para conocer si existen animales disponibles para adopción y sus requisitos.
+        </p>
+    </div>
+
+</main>
+
+<footer>
+    <div class="footer-contenido">
+        <h3>Criollos al Rescate</h3>
+        <p>Adopción responsable y bienestar animal. Contáctanos en nuestras redes oficiales:</p>
+        <div class="footer-redes">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="red-link">
+                <svg viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+                Facebook: Criollos al rescate
+            </a>
+            <a href="https://www.instagram.com/criollos_al_rescate/" target="_blank" rel="noopener" class="red-link">
+                <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+                Instagram: @criollos_al_rescate
+            </a>
+        </div>
+        <p class="footer-nota">Si deseas más información, consulta directamente nuestras redes oficiales.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

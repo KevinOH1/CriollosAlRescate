@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Información - Criollos al Rescate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">
+        <img src="logo.jpeg" alt="Logo Criollos al Rescate">
+        <h2>Criollos al Rescate</h2>
+    </a>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="info.html" class="activo">Info</a>
+        <a href="adopta.html">Adopta</a>
+        <a href="cuidados.html">Cuidados</a>
+        <a href="donaciones.html">Donaciones</a>
+        <a href="faq.html">FAQ</a>
+        <a href="actividades.html">¿Qué hacemos?</a>
+    </nav>
+</header>
+
+<main class="contenedor">
+
+    <div class="seccion-titulo revelar">
+        <h2>Conoce a Criollos al Rescate</h2>
+        <p>Una iniciativa ciudadana comprometida con el respeto y la segunda oportunidad para los animales criollos.</p>
+    </div>
+
+    <img src="logo.jpeg" alt="Criollos al Rescate" class="logo-grande revelar">
+
+    <div class="tarjetas revelar">
+        <div class="tarjeta">
+            <span class="badge">Identidad</span>
+            <h3>¿Quiénes somos?</h3>
+            <p>
+                Criollos al Rescate es una iniciativa dedicada a promover la adopción responsable,
+                realizar rescates controlados y brindar apoyo a rescatistas independientes.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="badge badge-rosa">Propósito</span>
+            <h3>Nuestra misión</h3>
+            <p>
+                Fomentar el respeto, cuidado y protección de los animales, creando conciencia sobre la
+                importancia de adoptar con responsabilidad y compromiso de por vida.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="badge badge-coral">Acción</span>
+            <h3>Nuestro compromiso</h3>
+            <p>
+                Ofrecer orientación, campañas de prevención (vacunas y desparasitación) y apoyo
+                organizado a quienes desean ayudar de manera real.
+            </p>
+        </div>
+    </div>
+
+    <div class="tabs-contenedor revelar">
+        <h3>¿Por qué decimos que NO somos refugio?</h3>
+        <div class="tabs-botones">
+            <button class="tab-btn activo" data-tab="info-1">Capacidad responsable</button>
+            <button class="tab-btn" data-tab="info-2">Trabajo en red</button>
+        </div>
+        <div id="info-1" class="tab-panel activo">
+            <p class="texto">
+                No contamos con instalaciones abiertas tipo albergue masivo. Trabajamos bajo un esquema
+                de rescate controlado para garantizar que cada animal atendido reciba alimento, atención y seguimiento adecuado.
+            </p>
+        </div>
+        <div id="info-2" class="tab-panel">
+            <p class="texto">
+                Apoyamos a rescatistas independientes y difundimos casos para lograr adopciones seguras.
+                Por ello, siempre pedimos contactarnos por redes sociales antes de acudir o trasladar un caso.
+            </p>
+        </div>
+    </div>
+
+</main>
+
+<footer>
+    <div class="footer-contenido">
+        <h3>Criollos al Rescate</h3>
+        <p>Adopción responsable y bienestar animal. Contáctanos en nuestras redes oficiales:</p>
+        <div class="footer-redes">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="red-link">
+                <svg viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+                Facebook: Criollos al rescate
+            </a>
+            <a href="https://www.instagram.com/criollos_al_rescate/" target="_blank" rel="noopener" class="red-link">
+                <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+                Instagram: @criollos_al_rescate
+            </a>
+        </div>
+        <p class="footer-nota">Si deseas más información, consulta directamente nuestras redes oficiales.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

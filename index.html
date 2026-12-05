@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - Criollos al Rescate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">
+        <img src="logo.jpeg" alt="Logo Criollos al Rescate">
+        <h2>Criollos al Rescate</h2>
+    </a>
+
+    <nav>
+        <a href="index.html" class="activo">Inicio</a>
+        <a href="info.html">Info</a>
+        <a href="adopta.html">Adopta</a>
+        <a href="cuidados.html">Cuidados</a>
+        <a href="donaciones.html">Donaciones</a>
+        <a href="faq.html">FAQ</a>
+        <a href="actividades.html">¿Qué hacemos?</a>
+    </nav>
+</header>
+
+<section class="portada">
+    <div class="portada-contenido">
+        <img src="logo.jpeg" alt="Logo Criollos al Rescate" class="portada-logo">
+        <h1>¡Bienvenidos a Criollos al Rescate!</h1>
+        <p id="frase-dinamica" class="frase-rotativa">
+            Un criollo no pide lujos: pide un lugar seguro y un corazón que lo elija.
+        </p>
+        <div class="hero-botones">
+            <a href="#bloque-cuidados-gancho" class="btn btn-primario">¿Seguro que los cuidas bien? Baja aquí</a>
+            <a href="actividades.html" class="btn btn-secundario">Ver actividades</a>
+        </div>
+    </div>
+</section>
+
+<main class="contenedor">
+
+    <section class="bloque-gancho revelar">
+        <div class="slide-layout">
+            <img src="rescate-inicio.jpg" alt="Labor de Criollos al Rescate" class="slide-img" onerror="this.src='logo.jpeg'">
+            <div>
+                <span class="badge">Sobre nuestra labor</span>
+                <h3>¿Cómo funciona Criollos al Rescate?</h3>
+                <p>
+                    Somos una iniciativa enfocada en la adopción responsable, el rescate controlado y el apoyo a rescatistas independientes.
+                    <strong>Importante: no somos un refugio abierto y actualmente no aceptamos más animales</strong>, porque cuidamos con responsabilidad
+                    lo que está bajo nuestro alcance y trabajamos en red para dar segundas oportunidades reales.
+                </p>
+                <div style="margin-top: 14px; display: flex; gap: 10px; flex-wrap: wrap;">
+                    <a href="info.html" class="btn btn-turquesa">Conoce nuestra historia</a>
+                    <a href="adopta.html" class="btn btn-primario">Haz el test de compañero</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="bloque-cuidados-gancho" class="bloque-gancho revelar" style="background: linear-gradient(120deg, var(--rosa-suave), var(--crema)); border-color: #ffd0e4;">
+        <div class="slide-layout">
+            <img src="cuidados-reto.jpg" alt="Cuidado responsable" class="slide-img" onerror="this.src='logo.jpeg'">
+            <div>
+                <span class="badge badge-rosa">Reto de curiosidad</span>
+                <h3>Oye... ¿seguro que los cuidas bien?</h3>
+                <p>
+                    Darles cariño es el inicio, pero vacunas, desparasitación, esterilización y un espacio seguro marcan la diferencia.
+                    Baja a nuestra sección de cuidados o pon a prueba tus hábitos con mini retos rápidos.
+                </p>
+                <div style="margin-top: 14px; display: flex; gap: 10px; flex-wrap: wrap;">
+                    <a href="cuidados.html" class="btn btn-primario">Ir a Cuidados y Mini Retos</a>
+                    <a href="#ejes-principales" class="btn btn-secundario">Seguir bajando</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ejes-principales" class="tarjetas revelar">
+        <div class="tarjeta">
+            <span class="badge">Adopción</span>
+            <h3>Hogares responsables</h3>
+            <p>Promovemos que cada adopción sea una decisión pensada, con compromiso y acompañamiento.</p>
+        </div>
+        <div class="tarjeta">
+            <span class="badge badge-coral">Rescate</span>
+            <h3>Rescate controlado</h3>
+            <p>Actuamos de forma organizada y apoyamos a rescatistas independientes sin saturar espacios.</p>
+        </div>
+        <div class="tarjeta">
+            <span class="badge">Apoyo</span>
+            <h3>Acopio y venta con causa</h3>
+            <p>Canalizamos apoyos y organizamos ventas con causa para respaldar el cuidado de los animales.</p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="footer-contenido">
+        <h3>Criollos al Rescate</h3>
+        <p>Adopción responsable y bienestar animal. Contáctanos en nuestras redes oficiales:</p>
+        <div class="footer-redes">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="red-link">
+                <svg viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+                Facebook: Criollos al rescate
+            </a>
+            <a href="https://www.instagram.com/criollos_al_rescate/" target="_blank" rel="noopener" class="red-link">
+                <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+                Instagram: @criollos_al_rescate
+            </a>
+        </div>
+        <p class="footer-nota">Si deseas más información, consulta directamente nuestras redes oficiales.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

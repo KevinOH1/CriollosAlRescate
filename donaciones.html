@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donaciones - Criollos al Rescate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">
+        <img src="logo.jpeg" alt="Logo Criollos al Rescate">
+        <h2>Criollos al Rescate</h2>
+    </a>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="info.html">Info</a>
+        <a href="adopta.html">Adopta</a>
+        <a href="cuidados.html">Cuidados</a>
+        <a href="donaciones.html" class="activo">Donaciones</a>
+        <a href="faq.html">FAQ</a>
+        <a href="actividades.html">¿Qué hacemos?</a>
+    </nav>
+</header>
+
+<main class="contenedor">
+
+    <div class="seccion-titulo revelar">
+        <h2>Ayúdanos a ayudar</h2>
+        <p>Existen diferentes formas de contribuir a las actividades de apoyo animal de manera directa y transparente.</p>
+    </div>
+
+    <div class="tarjetas revelar">
+        <div class="tarjeta">
+            <span class="badge">Acopio</span>
+            <h3>Centro de acopio</h3>
+            <p>Pregunta en nuestras redes qué artículos o insumos se están recibiendo actualmente antes de llevar tu apoyo.</p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="badge badge-rosa">Eventos</span>
+            <h3>Venta con causa</h3>
+            <p>Apoya las dinámicas y actividades de venta con causa que publica la organización en sus perfiles.</p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="badge badge-coral">Comunidad</span>
+            <h3>Difusión</h3>
+            <p>Comparte las publicaciones oficiales en Facebook e Instagram para que más familias responsables conozcan los casos.</p>
+        </div>
+    </div>
+
+    <div class="generador-caja revelar">
+        <span class="badge badge-rosa">Contacto rápido</span>
+        <h3>Prepara tu mensaje para Facebook o Instagram</h3>
+        <p class="texto">
+            Como las necesidades cambian constantemente, no manejamos un catálogo fijo aquí.
+            Elige el motivo de tu mensaje, cópialo con un clic y envíalo por nuestras redes oficiales:
+        </p>
+
+        <label for="motivo-mensaje"><strong>¿Sobre qué te gustaría preguntar?</strong></label>
+        <select id="motivo-mensaje" class="select-estilo">
+            <option value="acopio">Consultar qué reciben en el centro de acopio</option>
+            <option value="venta">Preguntar por ventas con causa vigentes</option>
+            <option value="adopcion">Consultar requisitos y disponibilidad de adopción</option>
+        </select>
+
+        <textarea id="texto-mensaje" rows="3" class="textarea-estilo">Hola, Criollos al Rescate. Me gustaría saber qué artículos están recibiendo actualmente en su centro de acopio y cómo puedo entregar mi apoyo. ¡Gracias!</textarea>
+
+        <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
+            <button id="btn-copiar-mensaje" class="btn btn-primario">Copiar mensaje</button>
+            <span id="aviso-copiado" style="display: none; color: #217994; font-weight: 800;">¡Mensaje copiado! Ahora pégalo en Facebook o Instagram.</span>
+        </div>
+    </div>
+
+    <div class="aviso revelar">
+        <h3>Importante antes de donar</h3>
+        <p>
+            Antes de realizar una donación, consulta directamente con la organización en <b>Facebook</b> o <b>Instagram</b>
+            qué se necesita en ese momento y cómo coordinar la entrega.
+        </p>
+    </div>
+
+</main>
+
+<footer>
+    <div class="footer-contenido">
+        <h3>Criollos al Rescate</h3>
+        <p>Adopción responsable y bienestar animal. Contáctanos en nuestras redes oficiales:</p>
+        <div class="footer-redes">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="red-link">
+                <svg viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+                Facebook: Criollos al rescate
+            </a>
+            <a href="https://www.instagram.com/criollos_al_rescate/" target="_blank" rel="noopener" class="red-link">
+                <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+                Instagram: @criollos_al_rescate
+            </a>
+        </div>
+        <p class="footer-nota">Si deseas más información, consulta directamente nuestras redes oficiales.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
